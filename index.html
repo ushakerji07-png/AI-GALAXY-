@@ -109,7 +109,7 @@ function first(obj, keys, fallback="") {
 }
 function normalize(raw, index) {
   const name = text(first(raw, ["name","title","tool_name","toolName"], "Unnamed AI Tool"));
-  const category = text(first(raw, ["category","categories","type","tag"], "Other"));
+  const category = text(first(raw, ["category","categories","type","tag","cat"], "Other"));
   const description = text(first(raw, ["description","desc","about","summary"], "Explore this AI tool and discover what it can do."));
   const url = text(first(raw, ["url","website","link","tool_url","website_url"], ""));
   const pricingRaw = text(first(raw, ["pricing","price","plan","cost","is_free"], "")).toLowerCase();
